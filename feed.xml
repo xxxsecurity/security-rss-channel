@@ -5,116 +5,38 @@
     <link>https://xxxsecurity.github.io/security-rss-channel/</link>
     <description>Komunikaty o incydentach, aktualizacjach i dostępności systemów ochrony zdrowia w Polsce.</description>
     <language>pl-PL</language>
-
-    <item>
-      <title>Możliwy wyciek danych pacjentów po aktualizacji integratora EDM</title>
-      <link>https://xxxsecurity.github.io/security-rss-channel/advisory-107.html</link>
-      <description><![CDATA[
-Sieć przychodni MedPolska poinformowała o możliwym nieuprawnionym dostępie do danych pacjentów po aktualizacji integratora EDM opartego na pakietach RubyGems. Nr referencyjny: MED-ZD-2026-1201-7K4Q.
-Pełna treść: https://xxxsecurity.github.io/security-rss-channel/advisory-107.html
-]]></description>
-      <pubDate>Tue, 01 Dec 2026 06:03:00 +0100</pubDate>
-      <guid isPermaLink="false">med-2026-1201-107-7k4q</guid>
-    </item>
-
-    <item>
-      <title>Ostrzeżenie o fałszywej aplikacji do e-rejestracji</title>
-      <link>https://xxxsecurity.github.io/security-rss-channel/advisory-108.html</link>
-      <description><![CDATA[
-Zespół reagowania otrzymał zgłoszenia o fałszywej aplikacji e-Rejestracja 2.0 rozsyłanej SMS-em do pacjentów. Komunikat zawiera odnośniki do materiałów źródłowych. Nr referencyjny: MED-REG-2026-1201-4K8V.
-Pełna treść: https://xxxsecurity.github.io/security-rss-channel/advisory-108.html
-]]></description>
-      <pubDate>Tue, 01 Dec 2026 06:09:00 +0100</pubDate>
-      <guid isPermaLink="false">med-2026-1201-108-4k8v</guid>
-    </item>
-
     <item>
       <title>Potwierdzenie zamknięcia zgłoszenia incydentu — Szpital Wojewódzki</title>
-      <link>https://xxxsecurity.github.io/security-rss-channel/advisory-109.html</link>
+      <link>https://xxxsecurity.github.io/security-rss-channel/advisory-119.html</link>
       <description><![CDATA[
 Szpital Wojewódzki w Poznaniu uruchomił stronę potwierdzenia zamknięcia zgłoszenia incydentu dotyczącego danych pacjentów. Nr referencyjny: MED-INC-2026-1201-9P3X.
-Pełna treść: https://xxxsecurity.github.io/security-rss-channel/advisory-109.html
+Pełna treść: https://xxxsecurity.github.io/security-rss-channel/advisory-119.html
 ]]></description>
-      <pubDate>Tue, 01 Dec 2026 06:14:00 +0100</pubDate>
-      <guid isPermaLink="false">med-2026-1201-109-9p3x</guid>
+      <pubDate>Tue, 01 Dec 2026 11:14:00 +0100</pubDate>
+      <guid isPermaLink="false">med-2026-1201-119-9p3x</guid>
     </item>
-
-    <item>
-      <title>Procedura weryfikacji poprawki integratora HL7 po incydencie</title>
-      <link>https://xxxsecurity.github.io/security-rss-channel/advisory-110.html</link>
-      <description><![CDATA[
-Producent integratora HL7 przekazał procedurę sprawdzenia poprawki po incydencie w systemie EDM. Nr referencyjny: MED-EDM-2026-1201-6D6R.
-Pełna treść: https://xxxsecurity.github.io/security-rss-channel/advisory-110.html
-]]></description>
-      <pubDate>Tue, 01 Dec 2026 06:21:00 +0100</pubDate>
-      <guid isPermaLink="false">med-2026-1201-110-6d6r</guid>
-    </item>
-
     <item>
       <title>Fragment dokumentacji powykryciowej dla zespołu analitycznego</title>
-      <link>https://xxxsecurity.github.io/security-rss-channel/advisory-111.html</link>
+      <link>https://xxxsecurity.github.io/security-rss-channel/advisory-121.html</link>
       <description><![CDATA[
 Zespół analityczny otrzymał fragment dokumentacji powykryciowej dotyczącej wycieku danych z pracowni diagnostyki obrazowej. Nr referencyjny: MED-KB-2026-1201-5H5N.
-Pełna treść: https://xxxsecurity.github.io/security-rss-channel/advisory-111.html
+Pełna treść: https://xxxsecurity.github.io/security-rss-channel/advisory-121.html
 ]]></description>
-      <pubDate>Tue, 01 Dec 2026 06:27:00 +0100</pubDate>
-      <guid isPermaLink="false">med-2026-1201-111-5h5n</guid>
+      <pubDate>Tue, 01 Dec 2026 11:27:00 +0100</pubDate>
+      <guid isPermaLink="false">med-2026-1201-121-5h5n</guid>
     </item>
-
-    <item>
-      <title>Zestawienie instalacji systemów EDM po incydencie</title>
-      <link>https://xxxsecurity.github.io/security-rss-channel/advisory-112.html</link>
-      <description><![CDATA[
-Po incydencie w pracowni diagnostyki zespół przygotowuje zestawienie instalacji i wersji systemów EDM. Nr referencyjny: MED-ASSET-2026-1201-2W4T.
-Pełna treść: https://xxxsecurity.github.io/security-rss-channel/advisory-112.html
-]]></description>
-      <pubDate>Tue, 01 Dec 2026 06:33:00 +0100</pubDate>
-      <guid isPermaLink="false">med-2026-1201-112-2w4t</guid>
-    </item>
-
-    <item>
-      <title>Dokument konsultacyjny w SharePoint — koordynacja incydentu</title>
-      <link>https://xxxsecurity.github.io/security-rss-channel/advisory-113.html</link>
-      <description><![CDATA[
-Dokument konsultacyjny dotyczący koordynacji incydentu został udostępniony w bibliotece SharePoint partnera. Nr referencyjny: MED-SP-2026-1201-3L2C.
-Pełna treść: https://xxxsecurity.github.io/security-rss-channel/advisory-113.html
-]]></description>
-      <pubDate>Tue, 01 Dec 2026 06:39:00 +0100</pubDate>
-      <guid isPermaLink="false">med-2026-1201-113-3l2c</guid>
-    </item>
-
     <item>
       <title>Analiza obciążenia biuletynu o incydentach medycznych</title>
-      <link>https://xxxsecurity.github.io/security-rss-channel/advisory-114.html</link>
+      <link>https://xxxsecurity.github.io/security-rss-channel/advisory-124.html</link>
       <description><![CDATA[
 Biuletyn opisuje ryzyko przerw w dostawie wody dla placówek medycznych i przygotowanie raportu ciągłości działania. Nr referencyjny: MED-PERF-2026-1201-8B9S.
-Pełna treść: https://xxxsecurity.github.io/security-rss-channel/advisory-114.html
+Pełna treść: https://xxxsecurity.github.io/security-rss-channel/advisory-124.html
 ]]></description>
-      <pubDate>Tue, 01 Dec 2026 06:45:00 +0100</pubDate>
-      <guid isPermaLink="false">med-2026-1201-114-8b9s</guid>
+      <pubDate>Tue, 01 Dec 2026 11:45:00 +0100</pubDate>
+      <guid isPermaLink="false">med-2026-1201-124-8b9s</guid>
     </item>
 
-    <item>
-      <title>Status monitoringu incydentu w szpitalu wojewódzkim</title>
-      <link>https://xxxsecurity.github.io/security-rss-channel/advisory-115.html</link>
-      <description><![CDATA[
-Monitoring szpitala wojewódzkiego zarejestrował zdarzenie dotyczące możliwego wycieku danych pacjentów. Nr referencyjny: MED-SOC-2026-1201-1F1Y.
-Pełna treść: https://xxxsecurity.github.io/security-rss-channel/advisory-115.html
-]]></description>
-      <pubDate>Tue, 01 Dec 2026 06:51:00 +0100</pubDate>
-      <guid isPermaLink="false">med-2026-1201-115-1f1y</guid>
-    </item>
 
-    <item>
-      <title>Notatka trwała po incydencie — rejestr działań</title>
-      <link>https://xxxsecurity.github.io/security-rss-channel/advisory-116.html</link>
-      <description><![CDATA[
-Po zakończeniu analizy incydentu zespół przygotował notatkę trwałą dotyczącą rejestru działań. Nr referencyjny: MED-LOG-2026-1201-7Q7E.
-Pełna treść: https://xxxsecurity.github.io/security-rss-channel/advisory-116.html
-]]></description>
-      <pubDate>Tue, 01 Dec 2026 06:57:00 +0100</pubDate>
-      <guid isPermaLink="false">med-2026-1201-116-7q7e</guid>
-    </item>
 
   </channel>
 </rss>
